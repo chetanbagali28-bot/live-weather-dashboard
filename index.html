@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#142746"><title>Weatherly | Chetan Bagali</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head>
+<body><div class="shell">
+<header><a class="brand" href="#"><span class="mark">W</span> weatherly<span class="dot">.</span></a><span class="credit">A PROJECT BY <b>CHETAN BAGALI</b></span></header>
+<main>
+<section class="intro"><div class="eyebrow"><i></i> LIVE WEATHER DASHBOARD</div><h1>Weather, at a <em>glance.</em></h1><p>Real-time conditions and a five-day outlook for any city.</p></section>
+<section class="searchbox"><form id="form"><label class="sr" for="city">City name</label><span class="search-icon">⌕</span><input id="city" type="search" maxlength="70" placeholder="Search a city... (e.g. Pune)"><button id="submit" type="submit"><span>Search weather</span> ↗</button></form><small>Try Mumbai, London, Tokyo or Pune</small></section>
+<div id="status" class="status" role="status" aria-live="polite">Search for a city to see its weather.</div>
+<section id="results" hidden>
+<div class="location"><div><small>CURRENT CONDITIONS</small><h2 id="place">—</h2><p id="date"></p></div><span class="live">● LIVE DATA</span></div>
+<article class="current"><div class="now"><div id="current-icon" class="big-icon"></div><div><div class="temp"><span id="temp">--</span><sup>°C</sup></div><b id="description">—</b><p id="feels">Feels like —°C</p></div></div>
+<div class="details"><div><span>⌁</span><small>WIND SPEED</small><b id="wind">— km/h</b></div><div><span>◌</span><small>HUMIDITY</small><b id="humidity">—%</b></div><div><span>☼</span><small>UV INDEX</small><b id="uv">—</b></div></div></article>
+<div class="forecast-title"><div><small>PLAN AHEAD</small><h2>5-day forecast</h2></div><span>Daily temperature range</span></div>
+<div id="forecast" class="forecast"></div><p class="source">Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a></p>
+</section></main>
+<footer><span>© 2026 Weatherly</span><span>Designed & developed by <b>Chetan Bagali (CB)</b></span></footer>
+</div><script src="script.js"></script></body></html>
